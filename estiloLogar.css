@@ -1,0 +1,182 @@
+.logar-se{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 100vh;
+    height: 100%;
+}
+.imagemLado{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    position: relative;
+    background-image: url(ftsSite/imagemFundo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.imagemLado::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to right, rgba(160, 159, 159, 0.7), rgba(0, 0, 0, 0.7));
+    z-index: 1;
+}
+.imagemLado > img{
+    width: 25vw;
+    z-index: 2;
+}
+.formLogin{
+    font-family: "FF Mark W05",Arial,sans-serif;
+    /* background-color: #1f1f1f; */
+    /* background-color: rgb(217 217 217); */
+    display: flex;
+    height: 100%;
+    width: 50vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.formLogin > h1{
+    font-size: 4vw;
+
+}
+.formLogin>p{
+    font-size: 1vw;
+    text-align: center;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.formLogin > input{
+    width: 20vw;
+    height: 50px;
+    background-color: rgb(180, 180, 180);
+    border-radius: 20px;
+    border: solid transparent 2px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#lbFT{
+    font-size: 100%;
+}
+.formLogin > label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#preview-image{
+    width: 5vw;
+    margin-bottom: 20px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+.fotoSelecionada{
+    border-radius: 20%;
+    border: 2px solid black;
+}
+
+#btFoto{
+    width: 20vw;
+    height: 50px;
+    border-radius: 20px;
+
+    border: solid transparent 2px;
+    background-color: #111111;
+    color: white;
+    margin-bottom: 30px;
+}
+
+#idFoto{
+    display: none;
+}
+#btSubmit{
+    color: white;
+    background-color: #111111;
+}
+.mensagemCadastro{
+    color: red;
+    margin-bottom: 50px;
+}
+#irLogin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20vw;
+    height: 50px;
+    background-color: #d12121;
+    border-radius: 20px;
+    border: solid transparent 2px;
+    padding: 20px;
+    margin-bottom: 10px;
+    color:  white;
+}
+
+@media screen and (max-width: 850px){
+
+    .logar-se{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: space-around;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 10px;
+        background-image: url(ftsSite/imagemFundo.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .formLogin > p{
+        font-size: 2vw;
+    }
+    .formLogin > input{
+        width: 40vw;
+    }
+    .formLogin{
+        width: 80vw;
+        height: 80vh;
+        background-color: white;
+        border-radius: 10%;
+    }
+    .imagemLado{
+        display: none;
+    }
+    #btFoto{
+        width: 40vw;
+    }
+    #preview-image{
+        width: 40vw;
+
+    }
+    #irLogin{
+        width: 40vw;
+    }
+
+}
+@media screen and (max-width: 400px){
+    .formLogin> h1{
+        font-size: 6vw;
+    }
+    .formLogin > p{
+        font-size: 3vw;
+    }
+    #btFoto{
+        width: 50vw;
+    }
+    .formLogin > input{
+        width: 50vw;
+    }
+    #preview-image{
+        width: 20vw;
+
+    }
+    #irLogin{
+        width: 50vw;
+    }
+}
+

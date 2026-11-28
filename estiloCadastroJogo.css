@@ -1,0 +1,221 @@
+.principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    height: 100%;
+    background: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+    
+}
+.principal > #topo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #111;
+    font-family: 'Roboto', sans-serif;
+    min-width: 40vw;
+    width: 700px;
+    height: 100px;
+    border-radius: 14px 14px 0px 0px;
+    border-bottom:2px #4CAF50 solid ;
+    margin-top: 10px;
+}
+.principal > #topo > h1{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 34px;
+    color: white;
+
+}
+.principal > #topo > p{
+    margin-top: 5px;
+    color: red;
+}
+.cadastro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1360px;
+    min-width: 40vw;
+    width: 700px;
+    background-color: #111;
+    border: 2px solid black;
+    margin-bottom: 30px;
+}
+.cadastro > div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#titulo{
+    color: white;
+    background-color: #111;
+}
+.cadastro > div > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    width: 100%;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.cadastro > div >  input{
+    width: 80%;
+    height: 40px;
+    background-color: rgb(180, 180, 180);
+    border-radius: 20px;
+    border: solid transparent 2px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+#idFoto{
+    display: none;
+}
+#nomeInput{
+    margin-top: 10px;
+    background-color: #111;
+    color: white;
+    font-size: 24px;
+    text-align: center; 
+}
+#imagemJogo{
+    width: 100%;
+    background-color: gray;
+}
+#imagemJogo > img{
+    margin-top: 20px;
+    width: 57%;
+    height: 600px;
+    border: 2px solid black;
+}
+#imagemJogo > label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 40px;
+    background-color: #4CAF50;
+    border-radius: 20px;
+    border: solid transparent 2px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+#imagemJogo > label > p {
+    font-size: 24px;
+}
+#generos > div > p input[type="radio"]{
+    width: 25px; /* Ajuste conforme necessário */
+    height: 25px; /* Ajuste conforme necessário */
+    align-items: right;
+    
+}
+#generos{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center; 
+    color: white;
+}
+#generos > div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    padding: 0px 10px 0px 10px;
+    gap: 10px;
+    align-items: center; 
+}
+#generos > p{
+    font-size: 32px;
+}
+#generos > div > p{
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+}
+#descricaoJogo > p{
+    margin-top: 20px;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    font-size: 24px;
+}
+#descricaoJogo > textarea{
+    font-family: 'Roboto', sans-serif;
+    padding: 10px;
+    color: white;
+    border: 1px solid white;
+    background-color: #111;
+    margin-bottom: 20px;
+}
+#precoJogo{
+    margin-top: 20px;
+    height: 100px;
+    background-color: #4CAF50 ;
+}
+#precoJogo > input{
+    font-size: 32px;
+    width: 100%;
+    height: 100%;
+    background-color: #4CAF50;
+    border-radius: 0px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+#enviar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#enviar > input{
+    background-color: #4CAF50;
+    height: 60px;
+    font-size: 24px;
+}
+@media (max-width: 710px){
+    .principal > #topo{
+        width: 80vw;
+    }
+    .cadastro > div > input{
+        width: 80%;
+    }
+    .cadastro{
+        width: 80vw;
+        height: 100%
+    }
+    #descricaoJogo > textarea{
+        width: 80%;
+
+    }
+    #generos > div{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 320px){
+    #generos > div{
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+#voltar{
+    margin-top: 10px;
+}
+#imgVoltar{
+    width: 50px;
+    height: 50px;
+}

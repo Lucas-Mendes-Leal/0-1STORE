@@ -1,0 +1,524 @@
+body{
+    background: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+}
+.principal{
+    width: 100%;
+    min-height: 600px;
+    height: 100%;
+    background-image: url(ftsSite/fundoHome.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    backdrop-filter: blur(10px); 
+    position: relative;
+}
+.principal::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+    z-index: -1;
+    opacity: 0.7;
+}
+
+.principal > p{
+    color: white;
+    width: 50%;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+.principal > img{
+    width: 300px;
+    margin-bottom: 30px;
+    animation: logoFlutuar 3s ease-in-out infinite;
+}
+@keyframes logoFlutuar {
+    0%{
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+.principal > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #4CAF50, #4CAF50 50%, transparent 50%, transparent);
+    background-size: 200% 200%;
+    transition: background-position 0.5s, color 0.5s;
+    width: 400px;
+    height: 60px;
+    font-size: 25px;
+    color: black;
+    border-radius: 15px;
+    border: solid 2px #4CAF50;
+    margin-bottom: 20px;
+    font-family: "MotivaSans", sans-serif;
+}
+
+.principal > a:hover {
+    background: linear-gradient(45deg, #4CAF50, #4CAF50 50%, hsla(224, 54%, 37%, 0.3) 50%, rgba(47, 79, 167, 0.3));
+    background-size: 200% 200%;
+    background-position: 100% 100%;
+    color: #4CAF50;
+    font-family: "MotivaSans-Bold", sans-serif;
+}
+@media screen and (max-width: 900px){
+    .principal > p{
+        width: 80%;
+    }
+}
+@media screen and (max-width: 420px) {
+    .principal > a{
+        width: 90%;
+    }
+    .principal > img{
+        width: 80%;
+    }
+}
+.apresentarJogos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    width: 100%;
+}
+.apresentarJogos > h1{
+    width: 100%;
+    font-size: 32px;
+    color: #4CAF50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+    margin-top: 30px;
+}
+.apresentarJogos > p {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 0px 20px;
+    width: 100%;
+    font-size: 18px;
+    color: #4CAF50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+}
+.jogos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.jogo{
+    margin: 0px 30px;
+    height: 100%;
+    width: 250px;
+}
+.jogo > p{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: center;
+    font-family: "MotivaSans", sans-serif;
+}
+.imgJogo{
+    position: relative;
+    padding: 3px;
+    overflow: hidden;
+}
+.imgJogo > img{
+    height: 400px;
+    width: 100%;
+}
+.imgJogo span:first-of-type{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, transparent, #4CAF50);
+    animation: animar1 2s linear infinite;
+}
+.overlay {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0; /* Inicia com altura 0 */
+    background-color: #4CAF50;
+    text-align: center;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: height 0.5s ease, opacity 0.5s ease; /* Adicionando transição de altura e opacidade */
+    z-index: 2;
+    padding: 10px;
+    transform-origin: top; /* Define a origem da transformação para o topo */
+}
+.overlay > p{
+    margin-bottom: 10px;
+}
+.imgJogo:hover .overlay {
+    height: 100%; /* Aumenta a altura para 100%, cobrindo toda a div */
+    opacity: 1;
+}
+@keyframes animar1 {
+    0%{
+        transform: translateX(-100%);
+    }
+    100%{
+        transform: translateX(100%);
+    }
+}
+.imgJogo span:nth-last-of-type(2){
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(to bottom, transparent, #4CAF50);
+    animation: animar2 2s linear infinite;
+    animation-delay: 1s;
+}
+@keyframes animar2 {
+    0%{
+        transform: translateY(-100%);
+    }
+    100%{
+        transform: translateY(100%);
+    }
+}
+.imgJogo span:nth-last-of-type(3){
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to left, transparent, #4CAF50);
+    animation: animar3 2s linear infinite;
+}
+@keyframes animar3 {
+    0%{
+        transform: translateX(100%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+.imgJogo span:last-of-type{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(to top, transparent, #4CAF50);
+    animation: animar4 2s linear infinite;
+    animation-delay: 1s;
+}
+@keyframes animar4 {
+    0%{
+        transform: translateY(100%);
+    }
+    100%{
+        transform: translateY(-100%);
+    }
+}
+@media screen and (max-width: 970px) {
+    .apresentarJogos{
+        height: 100%;
+    }
+    .jogo > p{
+        width: 100%;
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+    .jogos{
+        flex-direction: column;
+    }
+    .jogo{
+        margin: 0 0;
+    }
+}
+@media screen and (max-width: 300px){
+    .jogo{
+        width: 150px;
+    }
+    .jogo > p{
+        font-size: 20px;
+    }
+    .imgJogo > img{
+        height: 300px;
+        width: 150px;
+    }
+}
+@media screen and (max-width:170px){
+    .jogo{
+        width: 100px;
+    }
+    .imgJogo{
+        width: 100%;
+    }
+    .imgJogo > img{
+        height: 250px;
+        width: 100%;
+    }
+}
+.apresentarCaixas{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.apresentarCaixas > h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: #4CAF50;
+    font-size: 32px;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+.apresentarCaixas > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: #4CAF50;
+    margin: 30px 0px;
+    font-size: 18px;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+    padding: 0px 20px;
+}
+.formaCaixa{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px;
+}
+.caixa > p{
+    width: 100%;
+    color: #4CAF50;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "MotivaSans", sans-serif;
+    text-align: center;
+    padding: 10px 0px;
+}
+.caixa > img{
+    width: 20vw;
+    transition: 0.5s;
+    
+}
+.caixa > img:hover{
+    transform: scale(1.05);
+}
+.raridadePrincipal{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-around;
+}
+.raridades{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 400px;
+    transition: 0.5s;
+}
+.raridades > p {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "MotivaSans", sans-serif;
+    height: 40px;
+    text-align: center;
+    font-size: 15px;
+    border-radius: 5px 5px 0px 0px;
+    padding: 5px;
+    padding-top: 5px;
+}
+.raridades > img{
+    width: 100%;
+    height: 75%;
+    border: 2px solid black;
+}
+.raridades:hover{
+    transform: scale(1.05);
+}
+#Comum{
+    background-color: rgb(39, 39, 39);
+    color: white;
+}
+#Incomum{
+    background-color: #4CAF50;
+}
+
+#Rara{
+    background-color: rgb(12, 164, 164);
+}
+
+#Unico{
+    background-color: rgb(195, 129, 7);
+}
+@media screen and (max-width: 1036px) {
+    .formaCaixa{
+        flex-direction: column;
+    }
+    .caixa > img{
+        width: 300px;
+    }
+    .raridadePrincipal{
+        flex-wrap: wrap;
+    }
+    .raridades{
+        width: 300px;
+        height: 500px
+    }
+    .raridades > p{
+        font-size: 20px;
+        height: 60px;
+    }
+    .raridades > img{
+       height: 80%;
+    }
+}
+@media screen and (max-width: 650px) {
+    .raridadePrincipal{
+        flex-wrap: wrap;
+    }
+    .raridades > p{
+        font-size: 15px;
+    }
+    .raridades{
+        width: 200px;
+        height: 400px;
+    }
+}
+@media screen and (max-width: 320px){
+    .caixa{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .caixa > img{
+        width: 80vw;
+    }
+}
+.explicarRaridade{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+}
+.explicarRaridade > p {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: #4CAF50;
+    font-size: 28px;
+    font-family: "MotivaSans", sans-serif;
+}
+.explicarCor{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+.explicarCor > div{
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    margin: 10px 15px;
+    width: 200px;
+}
+
+
+.explicarCor > div:nth-child(1) > div{
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: rgb(39, 39, 39);
+    margin-right: 10px;
+}
+.explicarCor > div:nth-child(1){
+    color: white;
+}
+.explicarCor > div:nth-child(2) > div{
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: #4CAF50;
+    margin-right: 10px;
+}
+
+.explicarCor > div:nth-child(2){
+    color: #4CAF50;
+}
+.explicarCor > div:nth-child(3) > div{
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: rgb(12, 164, 164);
+    margin-right: 10px;
+}
+.explicarCor > div:nth-child(3){
+    color: cyan;
+}
+.explicarCor > div:nth-child(4) > div{
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: rgb(195, 129, 7);
+    margin-right: 10px;
+}
+.explicarCor > div:nth-child(4){
+    color: orange;
+}
+@media screen and (max-width: 170px) {
+    .explicarCor > div{
+        width: 100px;
+    }
+    .formCaixa{
+
+    }
+}

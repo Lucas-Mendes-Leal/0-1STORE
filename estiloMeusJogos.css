@@ -1,0 +1,184 @@
+.loja {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-family: "FF Mark W05",Arial,sans-serif;
+    height: 100%;
+
+
+}
+#enviar{
+    margin-bottom: 50px;
+}
+body{
+    background-image: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.meusJogos{
+    display: flex;
+    min-height: 100vh;
+    height: 100%;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+.meusJogos>h1{
+    font-size: 64px;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: left;
+    color: white;
+    margin: 20px 0px 20px 30px;
+}
+.meusJogos > form{
+    display: flex;
+    flex-direction: column;
+}
+.meusJogos > form > div{
+    display: flex;
+    align-items: top;
+}
+.meusJogos > form > div > label{
+    font-family: 'Roboto', sans-serif;
+    margin: 0px 30px 0px 30px;
+    font-size:  32px;
+    color: white;
+}
+.meusJogos > form > div > select {
+    font-family: 'Roboto', sans-serif;
+    display: block;
+    text-align: center;
+    line-height: 50%; /* Ajuste conforme necessário para centralizar verticalmente */
+    width: 250px;
+    height: 40px;
+    background-color: rgb(17 17 17);
+    color: white;
+    border-radius: 20px;
+    border: solid transparent 2px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+.meusJogos > form > div > select:hover{
+    background-color:rgb(41, 41, 41);
+}
+.meusJogos > P{
+    font-family: 'Roboto', sans-serif;
+    margin-top: 100px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    color: white;
+    font-size: 32px;
+}
+.meusJogos > form > input{
+    width: 100px;
+}
+.teste{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    margin-right: 5px;
+    margin-bottom: 30px;
+}
+.jogo {
+    position: relative;
+}
+
+.jogo .info {
+    text-align: center;
+}
+
+.jogo img {
+    display: flex;
+    height: 600px;
+    width: 400px;
+    border: 2px solid black;
+    
+
+}
+@media (max-width: 500px) {
+    .jogo img {
+        height: 300px;
+        width: 200px;
+    }
+}
+#titulo{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    font-size: 30px;
+    height: 50px;
+    background-color: #111;
+    border-radius: 10px 10px 0px 0px;
+}
+.overlay {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0; /* Inicia com altura 0 */
+    background-color: #4CAF50;
+    text-align: center;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: height 0.5s ease, opacity 0.5s ease; /* Adicionando transição de altura e opacidade */
+    z-index: 1;
+    transform-origin: top; /* Define a origem da transformação para o topo */
+}
+.overlay > p{
+    margin-bottom: 10px;
+}
+.teste:hover .overlay {
+    height: 100%; /* Aumenta a altura para 100%, cobrindo toda a div */
+    opacity: 1;
+}
+
+button {
+    width: 100%;
+    display: block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.teste:hover > button {
+    background-color: #347736;
+}
+#descricao{
+    text-align: justify;
+    padding: 0px 15px;
+
+}
+#botaoExcluir{
+    background-color: #d12121;
+}
+.teste:hover #botaoExcluir{
+    background-color: #961818;
+}
+.teste:hover #botaoAdicionar{
+    background-color: #347736;
+}
+.meusJogos > h1{
+    display: flex;
+    align-items: center;
+}
+.meusJogos > h1 > a{
+    display: flex;
+    align-items: center;
+}
+h1 >a > img{
+    height: 50px;
+    width: 50px;
+    margin-left: 10px;
+}

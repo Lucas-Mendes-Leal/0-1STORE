@@ -1,0 +1,14 @@
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, ambiente e backups locais
+*.log
+*.bak
+.env

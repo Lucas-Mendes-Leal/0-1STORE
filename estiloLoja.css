@@ -1,0 +1,224 @@
+
+.navegar{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.navegar>a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10vw;
+    height: 50px;
+    background-color: #111;
+    border: 1px solid black;
+    margin: 0px 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.navegar>a:hover{
+    background-color: #2e2e2e;
+}
+.navegar>a>li{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5vw;
+}
+@media (max-width: 750px){
+    .navegar{
+        flex-direction: column;
+    }
+    .navegar>a{
+        width: 80%;
+        margin-bottom: 10px;
+
+    }
+    .navegar>a>li{
+        font-size: 20px;
+    }
+}
+.loja {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-family: "FF Mark W05",Arial,sans-serif;
+
+
+}
+body{
+    background: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+}
+.generos{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+.generos>h1{
+    font-family: 'Roboto', sans-serif;
+    font-size: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: #111;
+    height: 100px;
+    border-radius: 15px 15px 0px 0px;
+    margin-bottom: 20px;
+}
+.teste{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.jogo {
+    position: relative;
+}
+
+.jogo .info {
+    text-align: center;
+}
+
+.jogo img {
+    display: flex;
+    height: 600px;
+    width: 400px;
+    border: 2px solid black;
+    
+
+}
+#titulo{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    text-align: center;
+    font-size: 30px;
+    width: 400px;
+    height: 80px;
+    background-color: #111;
+    border-radius: 10px 10px 0px 0px;
+}
+.overlay {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0; /* Inicia com altura 0 */
+    background-color: #4CAF50;
+    text-align: center;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: height 0.5s ease, opacity 0.5s ease; /* Adicionando transição de altura e opacidade */
+    z-index: 1;
+    transform-origin: top; /* Define a origem da transformação para o topo */
+}
+.overlay > p{
+    margin-bottom: 10px;
+}
+.teste:hover .overlay {
+    height: 100%; /* Aumenta a altura para 100%, cobrindo toda a div */
+    opacity: 1;
+}
+.teste:hover button{
+    background-color: #347736;
+}
+
+button {
+    width: 100%;
+    display: block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+#descricao{
+    text-align: justify;
+    padding: 0px 15px;
+
+}
+@media (max-width: 500px) {
+    .jogo img {
+        height: 300px;
+        width: 220px;
+    }
+    .overlay > p{
+        margin-bottom: 10px;
+        font-size: 12px;
+    }
+    
+}
+@media (max-width: 370px){
+    .generos>h1{
+        font-size: 40px;
+    }
+}
+#pesquisa{
+    
+    margin-top: 20px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+#search-label {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#search {
+    width: 380px;
+    padding: 10px;
+    height: 50px;
+    background-color: #111;
+    border-radius: 20px;
+    border: solid transparent 2px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+#search-icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 35%;
+    right: 15px; /* Ajuste conforme necessário para a posição do ícone */
+    transform: translateY(-50%);
+}
+#refresh{
+    position: relative;
+    top: -8px;
+    height: 50px;
+    width: 50px;
+    margin-left: 10px;
+}
+@media (max-width: 460px){
+    #search-label{
+        width: 100%;
+    }
+    #search{
+        width: 100%;
+    }
+    #search-icon{
+        right: 10%;
+    }
+}
+#buscar{
+    display: none;
+}

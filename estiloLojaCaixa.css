@@ -1,0 +1,142 @@
+body{
+    min-height: 100vh;
+    background: linear-gradient(180deg, rgb(30, 49, 103), rgb(55, 55, 56));
+}
+#caixasDisp{
+    width: 100%;
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 40px;
+    height: 100px;
+    border-radius: 20px 20px 0px 0px;
+    margin-bottom: 50px;
+}
+.caixas{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.caixa{
+    display: flex;
+    flex-direction: column;
+    margin: 0px 50px 50px 50px;
+}
+.caixa > div > img{
+    height: 200px;
+    width: 200px;
+}
+.caixa > .preco{
+    margin-top: 20px;
+    font-family: 'Roboto', sans-serif;
+    background-image: url(ftsSite/bordaCaixa.svg);
+    height: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    color: rgb(209, 209, 209);
+}
+.caixa > .preco > a{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.5s;
+    font-size: 24px;
+}
+.caixa > .nome{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 25px;
+    color: white;
+    transition: 0.5s;
+}
+.caixa > .menor{
+    margin-top: 10px;
+    background-color: #111;
+    height: 3px;
+    width: 100%;
+    transition: 0.5s;
+}
+.caixa:hover > .preco > a{
+    color: #4CAF50;
+}
+.caixa:hover{
+    transform: perspective(1000px) translateX(10px) translateY(10px) translateZ(20px);
+}
+.caixa:hover > .nome{
+    color: #4CAF50;
+}
+.caixa:hover > .menor{
+    background-color: #4CAF50;
+    height: 5px;
+}
+
+
+
+
+form{
+    
+    margin-top: 20px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+#search-label {
+    position: relative;
+    display: inline-block;
+}
+
+#search {
+    width: 380px;
+    padding: 10px;
+    height: 50px;
+    background-color: #111;
+    border-radius: 20px;
+    border: solid transparent 2px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+#search-icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 35%;
+    right: 15px; /* Ajuste conforme necessário para a posição do ícone */
+    transform: translateY(-50%);
+}
+#refresh{
+    position: relative;
+    top: -8px;
+    height: 50px;
+    width: 50px;
+    margin-left: 10px;
+}
+@media (max-width: 460px){
+    #search-label{
+        width: 100%;
+    }
+    #search{
+        width: 100%;
+    }
+    #search-icon{
+        right: 10%;
+    }
+}
+#buscar{
+    display: none;
+}
